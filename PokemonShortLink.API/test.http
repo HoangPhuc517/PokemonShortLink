@@ -1,0 +1,29 @@
+@host = https://localhost:7053
+@ownerId = taiguyen
+# Replace these variables with actual data after POST
+@jobId = 84a960e1-9f4d-457e-b53f-80d5600c3917
+@shortCode = acheh
+
+### 1. Create Pokemon Short Link
+POST {{host}}/api/pokemon
+X-Owner-Id: {{ownerId}}
+Content-Type: application/json
+
+{
+    "name": "pikachu"
+}
+
+
+### 2. Check Job progress/information
+GET {{host}}/api/Jobs/{{jobId}}
+X-Owner-Id: {{ownerId}}
+
+
+### 3. Filter created Pokemon list (PagedList)
+# Query parameters can be omitted if not filtering
+GET {{host}}/api/pokemon?pageIndex=1&pageSize=5&keyword=pika
+X-Owner-Id: {{ownerId}}
+
+
+### 4. Access actual Pokemon Short Link (Client/Browser redirect)
+GET {{host}}/s/{{shortCode}}

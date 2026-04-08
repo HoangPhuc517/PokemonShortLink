@@ -1,0 +1,16 @@
+global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Threading;
+global using System.Threading.Tasks;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;
+global using PokemonShortLink.Repositories;
+global using PokemonShortLink.Repositories.Entities;
+global using PokemonShortLink.Repositories.Enums;
+global using PokemonShortLink.Services.Models;
+global using PokemonShortLink.Services.Interfaces;
+global using PokemonShortLink.Services.Commons.Pagination;
+global using PokemonShortLink.Services.Commons.Options;
+global using PokemonShortLink.Services.Exceptions;

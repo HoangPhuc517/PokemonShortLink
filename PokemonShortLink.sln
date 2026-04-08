@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonShortLink.API", "PokemonShortLink.API\PokemonShortLink.API.csproj", "{4F98E88F-3533-4F57-8CC8-B38DC2DE383E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonShortLink.Services", "PokemonShortLink.Services\PokemonShortLink.Services.csproj", "{4FE88ADD-499C-4F71-AAD0-D93B2DF3DA88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonShortLink.Repositories", "PokemonShortLink.Repositories\PokemonShortLink.Repositories.csproj", "{1D93CC14-0511-4C12-B616-F5DE37400828}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonShortLink.Tests", "PokemonShortLink.Tests\PokemonShortLink.Tests.csproj", "{42C9F270-57C6-4189-8944-32AFB735D1E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F98E88F-3533-4F57-8CC8-B38DC2DE383E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F98E88F-3533-4F57-8CC8-B38DC2DE383E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F98E88F-3533-4F57-8CC8-B38DC2DE383E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F98E88F-3533-4F57-8CC8-B38DC2DE383E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FE88ADD-499C-4F71-AAD0-D93B2DF3DA88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FE88ADD-499C-4F71-AAD0-D93B2DF3DA88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FE88ADD-499C-4F71-AAD0-D93B2DF3DA88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FE88ADD-499C-4F71-AAD0-D93B2DF3DA88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D93CC14-0511-4C12-B616-F5DE37400828}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D93CC14-0511-4C12-B616-F5DE37400828}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D93CC14-0511-4C12-B616-F5DE37400828}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D93CC14-0511-4C12-B616-F5DE37400828}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42C9F270-57C6-4189-8944-32AFB735D1E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42C9F270-57C6-4189-8944-32AFB735D1E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42C9F270-57C6-4189-8944-32AFB735D1E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42C9F270-57C6-4189-8944-32AFB735D1E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D0F37EC6-CD54-49E3-BE9C-29A91AAC5142}
+	EndGlobalSection
+EndGlobal
